@@ -1,0 +1,8 @@
+# Please configure the IP address and port for velocity.
+velocity:
+  ip: "127.0.0.1"
+  port: 25565
+
+# How many minutes after the number of players on all servers reaches zero should the servers be shut down?
+# Default is 10 minutes.
+shutdown-delay-minutes: 10

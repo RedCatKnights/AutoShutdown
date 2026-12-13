@@ -1,0 +1,32 @@
+log:
+  shutting-down: "[AutoShutdown] No players for {threshold} minutes. Shutting down."
+
+command:
+  console-only: "This command is only for console."
+  unknown-subcommand: "Unknown subcommand."
+  invalid-boolean: "Invalid argument. Use: /autoshutdown auto [true|false]"
+  reloaded: "AutoShutdown configuration and languages reloaded."
+  auto-enabled: "Automatic shutdown has been ENABLED."
+  auto-disabled: "Automatic shutdown has been DISABLED."
+  help:
+    - "--- AutoShutdown Commands ---"
+    - "/autoshutdown help - Show this help message"
+    - "/autoshutdown status - Check current player count and shutdown timer"
+    - "/autoshutdown reload - Reload config.yml and languages.yml"
+    - "/autoshutdown auto [true|false] - Enable, disable, or toggle automatic shutdown"
+    - "-----------------------------"
+
+status:
+  connection-failed: "Failed to connect to Velocity. Check your config (IP/Port)."
+  header: "--- AutoShutdown Status ---"
+  state: "Auto-shutdown: {state}"
+  state-enabled: "ENABLED"
+  state-disabled: "DISABLED"
+  connected: "Connected to Velocity."
+  players: "Current players: {count}"
+  threshold: "Shutdown threshold: {threshold} minutes"
+  remaining: "Time until shutdown: {time}"
+  time-disabled: "Disabled"
+  time-reset: "Reset (Players online)"
+  time-remaining: "{remaining} minutes"
+  footer: "---------------------------"

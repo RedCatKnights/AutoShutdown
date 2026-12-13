@@ -1,0 +1,10 @@
+name: AutoShutdown
+version: 1.0.0
+author: RedCatKnights
+main: com.redcat.autoshutdown.AutoShutdownPlugin
+api-version: 1.13
+commands:
+  autoshutdown:
+    description: Manage AutoShutdown plugin.
+    usage: /autoshutdown <help|status|reload|auto [true|false]>
+    aliases: [as]
